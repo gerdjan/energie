@@ -1,6 +1,6 @@
 {
- "started": "2026-12-04T23:05:20+01:00",
- "finished": "2026-12-04T23:07:36+01:00",
+ "started": "2026-12-05T00:27:44+01:00",
+ "finished": "2026-12-05T00:28:21+01:00",
  "sources": {
   "frank": {
    "attempts": [
@@ -62,18 +62,27 @@
      "endpoint": "https://graphql.frankenergie.nl/",
      "variant": "day_str",
      "start": "2026-11-30",
-     "end": "2026-12-05",
+     "end": "2026-12-06",
      "http": 200,
-     "records": 120,
+     "records": 144,
      "body": ""
     },
     {
      "endpoint": "https://graphql.frankenergie.nl/",
      "variant": "day_str",
-     "start": "2026-12-04",
+     "start": "2026-12-05",
+     "end": "2026-12-07",
+     "http": 200,
+     "records": 24,
+     "body": ""
+    },
+    {
+     "endpoint": "https://graphql.frankenergie.nl/",
+     "variant": "day_str",
+     "start": "2026-12-05",
      "end": "2026-12-06",
      "http": 200,
-     "records": 48,
+     "records": 24,
      "body": ""
     }
    ]
@@ -85,8 +94,8 @@
     "frank"
    ],
    "approx": false,
-   "tomorrow_hours": 24,
-   "tomorrow_available": true
+   "tomorrow_hours": 0,
+   "tomorrow_available": false
   },
   "weer": {
    "attempts": [
@@ -104,14 +113,14 @@
    "hours": 1608,
    "hours_with_gaps_before_fill": 0,
    "hours_filled_from_default": 0,
-   "last_complete_hour": "2026-12-10T23:00"
+   "last_complete_hour": "2026-12-11T23:00"
   },
   "historie_prijzen": {
    "attempts": [
     {
-     "endpoint": "https://api.energy-charts.info/price?bzn=NL&start=2026-03-29&end=2026-12-04",
+     "endpoint": "https://api.energy-charts.info/price?bzn=NL&start=2026-03-29&end=2026-12-05",
      "http": 200,
-     "records": 24000,
+     "records": 24096,
      "body": ""
     }
    ]
@@ -125,22 +134,22 @@
      "body": ""
     },
     {
-     "endpoint": "https://archive-api.open-meteo.com/v1/archive?latitude=52.7&longitude=6.19&start_date=2026-08-27&end_date=2026-11-26&hourly=temperature_2m%2Cshortwave_radiation%2Ccloud_cover%2Cwind_speed_10m%2Cwind_speed_100m&timezone=Europe%2FAmsterdam",
+     "endpoint": "https://archive-api.open-meteo.com/v1/archive?latitude=52.7&longitude=6.19&start_date=2026-08-27&end_date=2026-11-27&hourly=temperature_2m%2Cshortwave_radiation%2Ccloud_cover%2Cwind_speed_10m%2Cwind_speed_100m&timezone=Europe%2FAmsterdam",
      "http": 200,
-     "records": 2208,
+     "records": 2232,
      "body": ""
     }
    ]
   },
   "historie": {
    "ok": true,
-   "days": 428,
+   "days": 429,
    "new_or_refreshed": 8,
    "skipped_incomplete": 1,
    "first_day": "2025-10-01",
-   "last_day": "2026-12-03",
+   "last_day": "2026-12-04",
    "frank_minus_energycharts_mean_eur_kwh": 0.0,
-   "overlap_hours": 1536,
+   "overlap_hours": 1560,
    "frank_minus_energycharts_max_abs": 1e-05
   }
  }
