@@ -1,6 +1,6 @@
 {
- "started": "2026-12-08T06:22:07+01:00",
- "finished": "2026-12-08T06:23:06+01:00",
+ "started": "2026-12-08T17:12:49+01:00",
+ "finished": "2026-12-08T17:13:53+01:00",
  "sources": {
   "frank": {
    "attempts": [
@@ -73,29 +73,20 @@
      "start": "2026-12-08",
      "end": "2026-12-10",
      "http": 200,
-     "records": 24,
-     "body": ""
-    },
-    {
-     "endpoint": "https://graphql.frankenergie.nl/",
-     "variant": "day_str",
-     "start": "2026-12-08",
-     "end": "2026-12-09",
-     "http": 200,
-     "records": 24,
+     "records": 48,
      "body": ""
     }
    ]
   },
   "prijzen": {
    "ok": true,
-   "hours_total": 1656,
+   "hours_total": 1680,
    "src_used": [
     "frank"
    ],
    "approx": false,
-   "tomorrow_hours": 0,
-   "tomorrow_available": false
+   "tomorrow_hours": 24,
+   "tomorrow_available": true
   },
   "weer": {
    "attempts": [
