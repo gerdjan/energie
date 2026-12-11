@@ -1,54 +1,42 @@
 {
  "methode": "leave-one-out op dagen met echt Frank-bedrag; model wordt telkens zonder die dag opnieuw gefit",
  "kosten_keten_alle_dagen": {
-  "n": 18,
-  "mae": 0.836722859300107,
-  "rmse": 1.0354214657592118,
-  "max_abs": 2.469926001847422
+  "n": 17,
+  "mae": 0.7875546656818,
+  "rmse": 1.0000039043542226,
+  "max_abs": 2.550114804540639
  },
  "kosten_keten_zonder_uitbijters": {
   "n": 16,
-  "mae": 0.793263928882125,
-  "rmse": 1.008222684531728,
-  "max_abs": 2.469926001847422
+  "mae": 0.7888878112985731,
+  "rmse": 1.0128250408976736,
+  "max_abs": 2.550114804540639
  },
  "kosten_bij_werkelijk_verbruik": {
-  "n": 18,
-  "mae": 0.28555555555555556,
-  "rmse": 0.4339226761634944,
-  "max_abs": 1.3099999999999996
+  "n": 17,
+  "mae": 0.191764705882353,
+  "rmse": 0.30497830202472165,
+  "max_abs": 1.0099999999999998
  },
  "afname_kwh": {
-  "n": 18,
-  "mae": 3.882835489173576,
-  "rmse": 6.092407222743437,
+  "n": 17,
+  "mae": 3.421455125522817,
+  "rmse": 5.586788580499596,
   "max_abs": 19.903833075938845
  },
  "teruglevering_kwh": {
-  "n": 18,
-  "mae": 1.1189854196431248,
-  "rmse": 1.5027969835767225,
-  "max_abs": 3.9078412982246125
+  "n": 17,
+  "mae": 1.0933064700502433,
+  "rmse": 1.4993806637337583,
+  "max_abs": 3.907940457977876
  },
  "dagen": [
   {
-   "d": "2026-10-11",
-   "frank": 2.79,
-   "voorspeld": 1.94,
-   "fout": -0.85,
-   "voorspeld_met_werkelijk_verbruik": 4.1,
-   "afname_werkelijk": 25.13,
-   "afname_voorspeld": 13.4,
-   "terug_werkelijk": 1.13,
-   "terug_voorspeld": 2.7,
-   "uitbijter_afname": true
-  },
-  {
    "d": "2026-10-12",
    "frank": 2.56,
-   "voorspeld": 2.35,
-   "fout": -0.21,
-   "voorspeld_met_werkelijk_verbruik": 2.58,
+   "voorspeld": 2.36,
+   "fout": -0.2,
+   "voorspeld_met_werkelijk_verbruik": 2.6,
    "afname_werkelijk": 14.5,
    "afname_voorspeld": 13.1,
    "terug_werkelijk": 6.44,
@@ -58,9 +46,9 @@
   {
    "d": "2026-10-13",
    "frank": 2.4,
-   "voorspeld": 1.91,
-   "fout": -0.49,
-   "voorspeld_met_werkelijk_verbruik": 2.24,
+   "voorspeld": 1.98,
+   "fout": -0.42,
+   "voorspeld_met_werkelijk_verbruik": 2.34,
    "afname_werkelijk": 11.1,
    "afname_voorspeld": 10.0,
    "terug_werkelijk": 0.6,
@@ -72,7 +60,7 @@
    "frank": 2.13,
    "voorspeld": 1.69,
    "fout": -0.44,
-   "voorspeld_met_werkelijk_verbruik": 1.98,
+   "voorspeld_met_werkelijk_verbruik": 2.01,
    "afname_werkelijk": 11.1,
    "afname_voorspeld": 10.7,
    "terug_werkelijk": 4.8,
@@ -82,9 +70,9 @@
   {
    "d": "2026-10-15",
    "frank": 0.3,
-   "voorspeld": 1.42,
-   "fout": 1.12,
-   "voorspeld_met_werkelijk_verbruik": 0.33,
+   "voorspeld": 1.41,
+   "fout": 1.11,
+   "voorspeld_met_werkelijk_verbruik": 0.23,
    "afname_werkelijk": 6.4,
    "afname_voorspeld": 8.6,
    "terug_werkelijk": 8.3,
@@ -94,9 +82,9 @@
   {
    "d": "2026-10-22",
    "frank": 2.82,
-   "voorspeld": 3.05,
-   "fout": 0.23,
-   "voorspeld_met_werkelijk_verbruik": 2.53,
+   "voorspeld": 3.19,
+   "fout": 0.37,
+   "voorspeld_met_werkelijk_verbruik": 2.65,
    "afname_werkelijk": 13.5,
    "afname_voorspeld": 16.4,
    "terug_werkelijk": 0.4,
@@ -106,9 +94,9 @@
   {
    "d": "2026-10-23",
    "frank": 3.17,
-   "voorspeld": 2.03,
-   "fout": -1.14,
-   "voorspeld_met_werkelijk_verbruik": 2.86,
+   "voorspeld": 2.14,
+   "fout": -1.03,
+   "voorspeld_met_werkelijk_verbruik": 3.02,
    "afname_werkelijk": 18.3,
    "afname_voorspeld": 13.1,
    "terug_werkelijk": 1.8,
@@ -118,9 +106,9 @@
   {
    "d": "2026-10-24",
    "frank": 1.62,
-   "voorspeld": 0.1,
-   "fout": -1.52,
-   "voorspeld_met_werkelijk_verbruik": 0.69,
+   "voorspeld": 0.85,
+   "fout": -0.77,
+   "voorspeld_met_werkelijk_verbruik": 2.63,
    "afname_werkelijk": 33.2,
    "afname_voorspeld": 13.3,
    "terug_werkelijk": 0.0,
@@ -130,9 +118,9 @@
   {
    "d": "2026-10-27",
    "frank": 2.54,
-   "voorspeld": 1.75,
-   "fout": -0.79,
-   "voorspeld_met_werkelijk_verbruik": 2.06,
+   "voorspeld": 1.81,
+   "fout": -0.73,
+   "voorspeld_met_werkelijk_verbruik": 2.14,
    "afname_werkelijk": 11.45,
    "afname_voorspeld": 9.8,
    "terug_werkelijk": 2.18,
@@ -142,9 +130,9 @@
   {
    "d": "2026-10-28",
    "frank": 3.7,
-   "voorspeld": 3.6,
-   "fout": -0.1,
-   "voorspeld_met_werkelijk_verbruik": 3.45,
+   "voorspeld": 3.62,
+   "fout": -0.08,
+   "voorspeld_met_werkelijk_verbruik": 3.49,
    "afname_werkelijk": 12.69,
    "afname_voorspeld": 13.8,
    "terug_werkelijk": 3.15,
@@ -154,9 +142,9 @@
   {
    "d": "2026-10-29",
    "frank": 3.09,
-   "voorspeld": 4.05,
-   "fout": 0.96,
-   "voorspeld_met_werkelijk_verbruik": 3.15,
+   "voorspeld": 4.04,
+   "fout": 0.95,
+   "voorspeld_met_werkelijk_verbruik": 3.13,
    "afname_werkelijk": 9.91,
    "afname_voorspeld": 12.1,
    "terug_werkelijk": 3.37,
@@ -166,9 +154,9 @@
   {
    "d": "2026-10-30",
    "frank": 5.12,
-   "voorspeld": 4.48,
-   "fout": -0.64,
-   "voorspeld_met_werkelijk_verbruik": 5.04,
+   "voorspeld": 4.53,
+   "fout": -0.59,
+   "voorspeld_met_werkelijk_verbruik": 5.15,
    "afname_werkelijk": 14.97,
    "afname_voorspeld": 14.8,
    "terug_werkelijk": 0.27,
@@ -178,8 +166,8 @@
   {
    "d": "2026-10-31",
    "frank": 2.08,
-   "voorspeld": 4.55,
-   "fout": 2.47,
+   "voorspeld": 4.63,
+   "fout": 2.55,
    "voorspeld_met_werkelijk_verbruik": 2.33,
    "afname_werkelijk": 9.37,
    "afname_voorspeld": 14.9,
@@ -190,9 +178,9 @@
   {
    "d": "2026-11-01",
    "frank": 5.56,
-   "voorspeld": 4.31,
-   "fout": -1.25,
-   "voorspeld_met_werkelijk_verbruik": 5.52,
+   "voorspeld": 4.42,
+   "fout": -1.14,
+   "voorspeld_met_werkelijk_verbruik": 5.67,
    "afname_werkelijk": 17.03,
    "afname_voorspeld": 13.4,
    "terug_werkelijk": 0.01,
@@ -202,9 +190,9 @@
   {
    "d": "2026-11-02",
    "frank": 4.21,
-   "voorspeld": 3.63,
-   "fout": -0.58,
-   "voorspeld_met_werkelijk_verbruik": 4.59,
+   "voorspeld": 3.66,
+   "fout": -0.55,
+   "voorspeld_met_werkelijk_verbruik": 4.65,
    "afname_werkelijk": 15.83,
    "afname_voorspeld": 13.2,
    "terug_werkelijk": 2.77,
@@ -214,9 +202,9 @@
   {
    "d": "2026-11-03",
    "frank": 3.62,
-   "voorspeld": 5.34,
-   "fout": 1.72,
-   "voorspeld_met_werkelijk_verbruik": 3.58,
+   "voorspeld": 5.45,
+   "fout": 1.83,
+   "voorspeld_met_werkelijk_verbruik": 3.64,
    "afname_werkelijk": 12.13,
    "afname_voorspeld": 17.0,
    "terug_werkelijk": 1.5,
@@ -226,9 +214,9 @@
   {
    "d": "2026-11-04",
    "frank": 4.48,
-   "voorspeld": 4.97,
-   "fout": 0.49,
-   "voorspeld_met_werkelijk_verbruik": 4.32,
+   "voorspeld": 5.07,
+   "fout": 0.59,
+   "voorspeld_met_werkelijk_verbruik": 4.42,
    "afname_werkelijk": 14.91,
    "afname_voorspeld": 17.7,
    "terug_werkelijk": 0.96,
@@ -238,9 +226,9 @@
   {
    "d": "2026-11-05",
    "frank": 6.46,
-   "voorspeld": 6.4,
-   "fout": -0.06,
-   "voorspeld_met_werkelijk_verbruik": 6.26,
+   "voorspeld": 6.52,
+   "fout": 0.06,
+   "voorspeld_met_werkelijk_verbruik": 6.38,
    "afname_werkelijk": 20.72,
    "afname_voorspeld": 21.3,
    "terug_werkelijk": 2.34,
@@ -249,41 +237,41 @@
   }
  ],
  "prijsmodel": {
-  "historie_dagen": 434,
+  "historie_dagen": 435,
   "eerste_dag": "2025-10-01",
-  "laatste_dag": "2026-12-09",
+  "laatste_dag": "2026-12-10",
   "testperiode_dagen": 150,
   "methode": "rolling origin, elke 25 dagen opnieuw gefit, per horizon k (dagen vooruit)",
   "per_horizon": {
    "1": {
-    "mae_ct": 3.84,
-    "rmse_ct": 5.82,
-    "mae_ct_profiel_x_L7": 4.88,
-    "mae_ct_alleen_L7": 6.05
+    "mae_ct": 3.85,
+    "rmse_ct": 5.84,
+    "mae_ct_profiel_x_L7": 4.97,
+    "mae_ct_alleen_L7": 6.12
    },
    "2": {
-    "mae_ct": 4.07,
-    "rmse_ct": 6.0,
-    "mae_ct_profiel_x_L7": 5.1,
-    "mae_ct_alleen_L7": 6.28
+    "mae_ct": 4.08,
+    "rmse_ct": 6.01,
+    "mae_ct_profiel_x_L7": 5.19,
+    "mae_ct_alleen_L7": 6.36
    },
    "3": {
     "mae_ct": 4.25,
     "rmse_ct": 6.11,
-    "mae_ct_profiel_x_L7": 5.23,
-    "mae_ct_alleen_L7": 6.41
+    "mae_ct_profiel_x_L7": 5.32,
+    "mae_ct_alleen_L7": 6.48
    },
    "4": {
-    "mae_ct": 4.41,
-    "rmse_ct": 6.22,
-    "mae_ct_profiel_x_L7": 5.33,
-    "mae_ct_alleen_L7": 6.49
+    "mae_ct": 4.39,
+    "rmse_ct": 6.21,
+    "mae_ct_profiel_x_L7": 5.4,
+    "mae_ct_alleen_L7": 6.55
    },
    "5": {
-    "mae_ct": 4.48,
-    "rmse_ct": 6.27,
-    "mae_ct_profiel_x_L7": 5.41,
-    "mae_ct_alleen_L7": 6.56
+    "mae_ct": 4.52,
+    "rmse_ct": 6.29,
+    "mae_ct_profiel_x_L7": 5.48,
+    "mae_ct_alleen_L7": 6.61
    }
   },
   "planner": {
@@ -291,10 +279,10 @@
    "venster_dagen": 5,
    "n_vensters": 73,
    "eenheid": "ct/kWh kale marktprijs, gemiddelde van de gekozen uren",
-   "model": 8.07,
-   "optimum_achteraf": 6.56,
-   "gemiddeld_uur": 17.18,
-   "alleen_uurprofiel": 10.5,
+   "model": 8.08,
+   "optimum_achteraf": 6.64,
+   "gemiddeld_uur": 17.14,
+   "alleen_uurprofiel": 10.51,
    "meteen_beginnen": 15.72
   }
  }
