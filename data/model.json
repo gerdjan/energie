@@ -14,7 +14,7 @@
   "k_c": 0.12464635660560427
  },
  "versie": 1,
- "gekalibreerd_op": "2026-12-13T06:36:17+00:00",
+ "gekalibreerd_op": "2026-12-13T19:43:42+00:00",
  "dagen_in_fit": 19,
  "dagen_met_frank": 15,
  "uitbijters_afname": [
@@ -245,7 +245,7 @@
   "omrekening": {
    "btw": 0.21,
    "toeslag": 0.129,
-   "bron_uur": "2026-12-13T23:00"
+   "bron_uur": "2026-12-14T23:00"
   },
   "kwaliteit": {
    "per_horizon": {
