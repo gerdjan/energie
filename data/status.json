@@ -1,6 +1,6 @@
 {
- "started": "2026-12-17T20:10:30+01:00",
- "finished": "2026-12-17T20:12:13+01:00",
+ "started": "2026-12-17T21:43:18+01:00",
+ "finished": "2026-12-17T21:44:03+01:00",
  "sources": {
   "frank": {
    "attempts": [
@@ -119,9 +119,9 @@
    "attempts": [
     {
      "endpoint": "https://api.energy-charts.info/price?bzn=NL&start=2026-03-29&end=2026-12-17",
-     "http": 503,
-     "records": 0,
-     "body": "<html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n"
+     "http": 200,
+     "records": 25248,
+     "body": ""
     }
    ]
   },
@@ -148,9 +148,9 @@
    "skipped_incomplete": 1,
    "first_day": "2025-10-01",
    "last_day": "2026-12-16",
-   "frank_minus_energycharts_mean_eur_kwh": null,
-   "overlap_hours": 0,
-   "frank_minus_energycharts_max_abs": null
+   "frank_minus_energycharts_mean_eur_kwh": 0.0,
+   "overlap_hours": 1848,
+   "frank_minus_energycharts_max_abs": 1e-05
   }
  }
 }
