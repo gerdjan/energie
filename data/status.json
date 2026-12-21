@@ -1,6 +1,6 @@
 {
- "started": "2026-12-20T21:15:27+01:00",
- "finished": "2026-12-20T21:16:44+01:00",
+ "started": "2026-12-21T13:35:09+01:00",
+ "finished": "2026-12-21T13:36:15+01:00",
  "sources": {
   "frank": {
    "attempts": [
@@ -80,16 +80,16 @@
      "endpoint": "https://graphql.frankenergie.nl/",
      "variant": "day_str",
      "start": "2026-12-20",
-     "end": "2026-12-21",
+     "end": "2026-12-22",
      "http": 200,
-     "records": 24,
+     "records": 48,
      "body": ""
     },
     {
      "endpoint": "https://graphql.frankenergie.nl/",
      "variant": "day_str",
-     "start": "2026-12-20",
-     "end": "2026-12-22",
+     "start": "2026-12-21",
+     "end": "2026-12-23",
      "http": 200,
      "records": 48,
      "body": ""
@@ -98,7 +98,7 @@
   },
   "prijzen": {
    "ok": true,
-   "hours_total": 1968,
+   "hours_total": 1992,
    "src_used": [
     "frank"
    ],
@@ -111,39 +111,25 @@
     {
      "endpoint": "https://api.open-meteo.com/v1/forecast?latitude=52.7&longitude=6.19&hourly=temperature_2m%2Cshortwave_radiation%2Ccloud_cover%2Cwind_speed_10m%2Cwind_speed_100m&timezone=Europe%2FAmsterdam&past_days=60&forecast_days=7&models=knmi_seamless",
      "model": "knmi_seamless",
-     "http": 429,
-     "records": 0,
-     "valid": 0,
-     "body": "{\"error\":true,\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\"}"
-    },
-    {
-     "endpoint": "https://api.open-meteo.com/v1/forecast?latitude=52.7&longitude=6.19&hourly=temperature_2m%2Cshortwave_radiation%2Ccloud_cover%2Cwind_speed_10m%2Cwind_speed_100m&timezone=Europe%2FAmsterdam&past_days=60&forecast_days=7",
-     "model": "standaard",
-     "http": 429,
-     "records": 0,
-     "valid": 0,
-     "body": "{\"error\":true,\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\"}"
-    },
-    {
-     "endpoint": "https://api.brightsky.dev/weather?lat=52.7&lon=6.19&date=2026-12-20&last_date=2026-12-27&tz=Europe%2FAmsterdam",
-     "model": "brightsky",
      "http": 200,
-     "records": 151,
-     "valid": 151,
+     "records": 1608,
+     "valid": 1608,
      "body": ""
     }
    ],
    "ok": true,
-   "model_used": "brightsky-reserve",
-   "hours": 1609,
-   "note": "Open-Meteo onbereikbaar; reserve gebruikt, wind op 100 m geschat"
+   "model_used": "knmi_seamless",
+   "hours": 1608,
+   "hours_with_gaps_before_fill": 0,
+   "hours_filled_from_default": 0,
+   "last_complete_hour": "2026-12-27T23:00"
   },
   "historie_prijzen": {
    "attempts": [
     {
-     "endpoint": "https://api.energy-charts.info/price?bzn=NL&start=2026-03-29&end=2026-12-20",
+     "endpoint": "https://api.energy-charts.info/price?bzn=NL&start=2026-03-29&end=2026-12-21",
      "http": 200,
-     "records": 25536,
+     "records": 25632,
      "body": ""
     }
    ]
@@ -157,22 +143,22 @@
      "body": ""
     },
     {
-     "endpoint": "https://archive-api.open-meteo.com/v1/archive?latitude=52.7&longitude=6.19&start_date=2026-08-27&end_date=2026-12-12&hourly=temperature_2m%2Cshortwave_radiation%2Ccloud_cover%2Cwind_speed_10m%2Cwind_speed_100m&timezone=Europe%2FAmsterdam",
+     "endpoint": "https://archive-api.open-meteo.com/v1/archive?latitude=52.7&longitude=6.19&start_date=2026-08-27&end_date=2026-12-13&hourly=temperature_2m%2Cshortwave_radiation%2Ccloud_cover%2Cwind_speed_10m%2Cwind_speed_100m&timezone=Europe%2FAmsterdam",
      "http": 200,
-     "records": 2592,
+     "records": 2616,
      "body": ""
     }
    ]
   },
   "historie": {
    "ok": true,
-   "days": 444,
+   "days": 445,
    "new_or_refreshed": 8,
    "skipped_incomplete": 1,
    "first_day": "2025-10-01",
-   "last_day": "2026-12-19",
+   "last_day": "2026-12-20",
    "frank_minus_energycharts_mean_eur_kwh": 0.0,
-   "overlap_hours": 1920,
+   "overlap_hours": 1944,
    "frank_minus_energycharts_max_abs": 1e-05
   }
  }
