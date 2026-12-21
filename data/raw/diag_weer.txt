@@ -1,14 +1,14 @@
-Mon Dec 21 22:09:38 UTC 2026
+Mon Dec 21 23:12:49 UTC 2026
 --- DNS
-51.81.167.44    STREAM api.open-meteo.com
-51.81.167.44    DGRAM  
-51.81.167.44    RAW    
+167.114.211.86  STREAM api.open-meteo.com
+167.114.211.86  DGRAM  
+167.114.211.86  RAW    
 --- curl IPv4 forecast
-200 connect=0.011082 tls=0.031149 total=0.040912
+200 connect=0.022073 tls=0.062068 total=0.081432
 --- curl IPv6 forecast
 curl: (6) Could not resolve host: api.open-meteo.com
-000 connect=0.000000 tls=0.000000 total=0.031423
+000 connect=0.000000 tls=0.000000 total=0.063456
 --- curl archive
-200 total=0.660192
+200 total=0.428422
 --- curl brightsky
-404 total=0.530862
+404 total=0.315489
