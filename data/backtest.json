@@ -153,41 +153,41 @@
   }
  ],
  "prijsmodel": {
-  "historie_dagen": 448,
+  "historie_dagen": 449,
   "eerste_dag": "2025-10-01",
-  "laatste_dag": "2026-12-23",
+  "laatste_dag": "2026-12-24",
   "testperiode_dagen": 150,
   "methode": "rolling origin, elke 25 dagen opnieuw gefit, per horizon k (dagen vooruit)",
   "per_horizon": {
    "1": {
-    "mae_ct": 4.09,
-    "rmse_ct": 6.01,
-    "mae_ct_profiel_x_L7": 5.04,
-    "mae_ct_alleen_L7": 6.01
+    "mae_ct": 4.15,
+    "rmse_ct": 6.08,
+    "mae_ct_profiel_x_L7": 5.06,
+    "mae_ct_alleen_L7": 6.02
    },
    "2": {
-    "mae_ct": 4.32,
-    "rmse_ct": 6.22,
-    "mae_ct_profiel_x_L7": 5.36,
-    "mae_ct_alleen_L7": 6.34
+    "mae_ct": 4.4,
+    "rmse_ct": 6.29,
+    "mae_ct_profiel_x_L7": 5.38,
+    "mae_ct_alleen_L7": 6.35
    },
    "3": {
-    "mae_ct": 4.46,
-    "rmse_ct": 6.34,
-    "mae_ct_profiel_x_L7": 5.58,
-    "mae_ct_alleen_L7": 6.56
-   },
-   "4": {
     "mae_ct": 4.55,
     "rmse_ct": 6.43,
-    "mae_ct_profiel_x_L7": 5.76,
+    "mae_ct_profiel_x_L7": 5.61,
+    "mae_ct_alleen_L7": 6.57
+   },
+   "4": {
+    "mae_ct": 4.65,
+    "rmse_ct": 6.53,
+    "mae_ct_profiel_x_L7": 5.78,
     "mae_ct_alleen_L7": 6.72
    },
    "5": {
-    "mae_ct": 4.64,
-    "rmse_ct": 6.5,
-    "mae_ct_profiel_x_L7": 5.91,
-    "mae_ct_alleen_L7": 6.86
+    "mae_ct": 4.71,
+    "rmse_ct": 6.59,
+    "mae_ct_profiel_x_L7": 5.94,
+    "mae_ct_alleen_L7": 6.87
    }
   },
   "planner": {
@@ -195,11 +195,11 @@
    "venster_dagen": 5,
    "n_vensters": 73,
    "eenheid": "ct/kWh kale marktprijs, gemiddelde van de gekozen uren",
-   "model": 9.23,
-   "optimum_achteraf": 7.67,
-   "gemiddeld_uur": 17.83,
-   "alleen_uurprofiel": 11.65,
-   "meteen_beginnen": 16.36
+   "model": 9.34,
+   "optimum_achteraf": 7.73,
+   "gemiddeld_uur": 17.75,
+   "alleen_uurprofiel": 11.64,
+   "meteen_beginnen": 16.43
   }
  }
 }
