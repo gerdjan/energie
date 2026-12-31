@@ -1,6 +1,6 @@
 {
- "started": "2026-12-31T13:52:50+01:00",
- "finished": "2026-12-31T13:57:07+01:00",
+ "started": "2026-12-31T21:58:35+01:00",
+ "finished": "2026-12-31T22:01:40+01:00",
  "sources": {
   "frank": {
    "attempts": [
@@ -19,7 +19,7 @@
      "start": "2026-10-11",
      "end": "2026-10-21",
      "http": 200,
-     "records": 216,
+     "records": 240,
      "body": ""
     },
     {
@@ -28,7 +28,7 @@
      "start": "2026-10-21",
      "end": "2026-10-31",
      "http": 200,
-     "records": 217,
+     "records": 241,
      "body": ""
     },
     {
@@ -46,7 +46,7 @@
      "start": "2026-11-10",
      "end": "2026-11-20",
      "http": 200,
-     "records": 192,
+     "records": 240,
      "body": ""
     },
     {
@@ -120,18 +120,32 @@
     {
      "endpoint": "https://api.open-meteo.com/v1/forecast?latitude=52.7&longitude=6.19&hourly=temperature_2m%2Cshortwave_radiation%2Ccloud_cover%2Cwind_speed_10m%2Cwind_speed_100m&timezone=Europe%2FAmsterdam&past_days=60&forecast_days=7&models=knmi_seamless",
      "model": "knmi_seamless",
+     "http": 429,
+     "records": 0,
+     "valid": 0,
+     "body": "{\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}"
+    },
+    {
+     "endpoint": "https://api.open-meteo.com/v1/forecast?latitude=52.7&longitude=6.19&hourly=temperature_2m%2Cshortwave_radiation%2Ccloud_cover%2Cwind_speed_10m%2Cwind_speed_100m&timezone=Europe%2FAmsterdam&past_days=60&forecast_days=7",
+     "model": "standaard",
+     "http": 429,
+     "records": 0,
+     "valid": 0,
+     "body": "{\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}"
+    },
+    {
+     "endpoint": "https://api.brightsky.dev/weather?lat=52.7&lon=6.19&date=2026-12-31&last_date=2027-01-07&tz=Europe%2FAmsterdam",
+     "model": "brightsky",
      "http": 200,
-     "records": 1608,
-     "valid": 1608,
+     "records": 150,
+     "valid": 150,
      "body": ""
     }
    ],
    "ok": true,
-   "model_used": "knmi_seamless",
-   "hours": 1608,
-   "hours_with_gaps_before_fill": 0,
-   "hours_filled_from_default": 0,
-   "last_complete_hour": "2027-01-06T23:00"
+   "model_used": "brightsky-reserve",
+   "hours": 1609,
+   "note": "Open-Meteo onbereikbaar; reserve gebruikt, wind op 100 m geschat"
   },
   "historie_prijzen": {
    "attempts": [
