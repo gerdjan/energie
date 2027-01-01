@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T23:06:56+01:00",
+ "fetched_at": "2027-01-01T14:25:39+01:00",
  "unit": "EUR/kWh",
  "tz": "Europe/Amsterdam",
  "hours": [
@@ -24034,7 +24034,7 @@
    "market_tax": 0.02113,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24045,7 +24045,7 @@
    "market_tax": 0.01817,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24056,7 +24056,7 @@
    "market_tax": 0.01589,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24067,7 +24067,7 @@
    "market_tax": 0.01505,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24078,7 +24078,7 @@
    "market_tax": 0.01507,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24089,7 +24089,7 @@
    "market_tax": 0.01556,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24100,7 +24100,7 @@
    "market_tax": 0.01694,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24111,7 +24111,7 @@
    "market_tax": 0.01895,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24122,7 +24122,7 @@
    "market_tax": 0.02091,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24133,7 +24133,7 @@
    "market_tax": 0.02195,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24144,7 +24144,7 @@
    "market_tax": 0.02147,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24155,7 +24155,7 @@
    "market_tax": 0.01835,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24166,7 +24166,7 @@
    "market_tax": 0.01812,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24177,7 +24177,7 @@
    "market_tax": 0.0175,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24188,7 +24188,7 @@
    "market_tax": 0.01673,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24199,7 +24199,7 @@
    "market_tax": 0.0185,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24210,7 +24210,7 @@
    "market_tax": 0.02119,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24221,7 +24221,7 @@
    "market_tax": 0.02128,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24232,7 +24232,7 @@
    "market_tax": 0.02154,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24243,7 +24243,7 @@
    "market_tax": 0.02173,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24254,7 +24254,7 @@
    "market_tax": 0.02032,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24265,7 +24265,7 @@
    "market_tax": 0.01773,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24276,7 +24276,7 @@
    "market_tax": 0.01708,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24287,7 +24287,7 @@
    "market_tax": 0.01771,
    "markup": 0.01815,
    "energy_tax": 0.11085,
-   "n": 2,
+   "n": 1,
    "src": "frank",
    "approx": false
   },
@@ -24298,7 +24298,7 @@
    "market_tax": 0.01583,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24309,7 +24309,7 @@
    "market_tax": 0.01621,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24320,7 +24320,7 @@
    "market_tax": 0.01469,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24331,7 +24331,7 @@
    "market_tax": 0.01187,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24342,7 +24342,7 @@
    "market_tax": 0.00977,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24353,7 +24353,7 @@
    "market_tax": 0.00954,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24364,7 +24364,7 @@
    "market_tax": 0.00956,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24375,7 +24375,7 @@
    "market_tax": 0.00957,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24386,7 +24386,7 @@
    "market_tax": 0.00996,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24397,7 +24397,7 @@
    "market_tax": 0.00937,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24408,7 +24408,7 @@
    "market_tax": 0.00906,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24419,7 +24419,7 @@
    "market_tax": 0.00955,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24430,7 +24430,7 @@
    "market_tax": 0.01286,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24441,7 +24441,7 @@
    "market_tax": 0.0099,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24452,7 +24452,7 @@
    "market_tax": 0.01719,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24463,7 +24463,7 @@
    "market_tax": 0.02335,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24474,7 +24474,7 @@
    "market_tax": 0.02478,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24485,7 +24485,7 @@
    "market_tax": 0.02472,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24496,7 +24496,7 @@
    "market_tax": 0.02238,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24507,7 +24507,7 @@
    "market_tax": 0.02076,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24518,7 +24518,7 @@
    "market_tax": 0.01936,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24529,7 +24529,7 @@
    "market_tax": 0.01723,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24540,7 +24540,7 @@
    "market_tax": 0.01934,
    "markup": 0.01815,
    "energy_tax": 0.1065,
-   "n": 1,
+   "n": 2,
    "src": "frank",
    "approx": false
   },
@@ -24549,6 +24549,270 @@
    "all_in": 0.22756,
    "market": 0.08505,
    "market_tax": 0.01786,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 2,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T00:00",
+   "all_in": 0.21793,
+   "market": 0.07709,
+   "market_tax": 0.01619,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T01:00",
+   "all_in": 0.21542,
+   "market": 0.07502,
+   "market_tax": 0.01575,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T02:00",
+   "all_in": 0.20935,
+   "market": 0.07,
+   "market_tax": 0.0147,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T03:00",
+   "all_in": 0.2072,
+   "market": 0.06822,
+   "market_tax": 0.01433,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T04:00",
+   "all_in": 0.20787,
+   "market": 0.06878,
+   "market_tax": 0.01444,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T05:00",
+   "all_in": 0.2144,
+   "market": 0.07417,
+   "market_tax": 0.01558,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T06:00",
+   "all_in": 0.21522,
+   "market": 0.07485,
+   "market_tax": 0.01572,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T07:00",
+   "all_in": 0.24214,
+   "market": 0.0971,
+   "market_tax": 0.02039,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T08:00",
+   "all_in": 0.27918,
+   "market": 0.12771,
+   "market_tax": 0.02682,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T09:00",
+   "all_in": 0.30267,
+   "market": 0.14712,
+   "market_tax": 0.0309,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T10:00",
+   "all_in": 0.29862,
+   "market": 0.14378,
+   "market_tax": 0.03019,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T11:00",
+   "all_in": 0.28727,
+   "market": 0.1344,
+   "market_tax": 0.02822,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T12:00",
+   "all_in": 0.28242,
+   "market": 0.13039,
+   "market_tax": 0.02738,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T13:00",
+   "all_in": 0.2679,
+   "market": 0.11839,
+   "market_tax": 0.02486,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T14:00",
+   "all_in": 0.28378,
+   "market": 0.13151,
+   "market_tax": 0.02762,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T15:00",
+   "all_in": 0.30607,
+   "market": 0.14993,
+   "market_tax": 0.03149,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T16:00",
+   "all_in": 0.31893,
+   "market": 0.16056,
+   "market_tax": 0.03372,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T17:00",
+   "all_in": 0.32903,
+   "market": 0.16891,
+   "market_tax": 0.03547,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T18:00",
+   "all_in": 0.32828,
+   "market": 0.16829,
+   "market_tax": 0.03534,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T19:00",
+   "all_in": 0.32841,
+   "market": 0.1684,
+   "market_tax": 0.03536,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T20:00",
+   "all_in": 0.3185,
+   "market": 0.16021,
+   "market_tax": 0.03364,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T21:00",
+   "all_in": 0.30607,
+   "market": 0.14993,
+   "market_tax": 0.03149,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T22:00",
+   "all_in": 0.30547,
+   "market": 0.14944,
+   "market_tax": 0.03138,
+   "markup": 0.01815,
+   "energy_tax": 0.1065,
+   "n": 1,
+   "src": "frank",
+   "approx": false
+  },
+  {
+   "t": "2027-01-02T23:00",
+   "all_in": 0.285,
+   "market": 0.13252,
+   "market_tax": 0.02783,
    "markup": 0.01815,
    "energy_tax": 0.1065,
    "n": 1,
